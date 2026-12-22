@@ -11,45 +11,49 @@ The motivation was equally simple: G'MIC is one of the most powerful and underap
 
 
 <table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="artwing-d/01_apply_effect.png"><img src="artwing-d/01_apply_effect.png" width="100%" alt="Apply an effect and tweak it"></a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="artwing-d/02_open_images.png"><img src="artwing-d/02_open_images.png" width="100%" alt="Open images from anywhere"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="artwing-d/03_effect_tour.png"><img src="artwing-d/03_effect_tour.png" width="100%" alt="Tour the effect categories"></a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="artwing-d/04_realtime.png"><img src="artwing-d/04_realtime.png" width="100%" alt="Realtime FX on every picked image"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="artwing-d/05_stack.png"><img src="artwing-d/05_stack.png" width="100%" alt="Stack effects with CREATE"></a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="artwing-d/06_save.png"><img src="artwing-d/06_save.png" width="100%" alt="CREATE and EXPORT"></a>
-    </td>
-  </tr>
+    <tr>
+        <td width="100%" align="center" valign="top">
+        <a href="artwing-d/01_apply_effect.png"><img src="artwing-d/01_apply_effect.png" width="100%" alt="Apply an effect and tweak it"></a>
+        </td>
+    </tr> 
 </table>
+<table>
+    <tr>
+        <td width="50%" align="center" valign="top">
+        <a href="artwing-d/02_open_images.png"><img src="artwing-d/02_open_images.png" width="100%" alt="Open images from anywhere"></a>
+        </td>
+        <td width="50%" align="center" valign="top">
+        <a href="artwing-d/03_effect_tour.png"><img src="artwing-d/03_effect_tour.png" width="100%" alt="Tour the effect categories"></a>
+        </td>
+    </tr>
+    <tr>
+        <td width="50%" align="center" valign="top">
+        <a href="artwing-d/04_realtime.png"><img src="artwing-d/04_realtime.png" width="100%" alt="Realtime FX on every picked image"></a>
+        </td>
+        <td width="50%" align="center" valign="top">
+        <a href="artwing-d/05_stack.png"><img src="artwing-d/05_stack.png" width="100%" alt="Stack effects with CREATE"></a>
+        </td>
+    </tr>
+    <tr>
+        <td width="50%" align="center" valign="top">
+        <a href="artwing-d/06_save.png"><img src="artwing-d/06_save.png" width="100%" alt="CREATE and EXPORT"></a>
+        </td>
+        <td width="33%" align="center" valign="top">
+        <a href="artwing-d/07_load_project.png"><img src="artwing-d/07_load_project.png" width="100%" alt="Load a saved project"></a>
+    </td>
+    </tr>
+    <tr>
+        <td width="33%" align="center" valign="top">
+        <a href="artwing-d/08_restore.png"><img src="artwing-d/08_restore.png" width="100%" alt="Pick up where you left off"></a>
+        </td>
+        <td width="33%" align="center" valign="top">
+        <a href="artwing-d/09_resets.png"><img src="artwing-d/09_resets.png" width="100%" alt="Reset parameters, effect or image"></a>
+        </td>
+    </tr>
+ </table>
 
 <table>
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <a href="artwing-d/07_load_project.png"><img src="artwing-d/07_load_project.png" width="100%" alt="Load a saved project"></a>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="artwing-d/08_restore.png"><img src="artwing-d/08_restore.png" width="100%" alt="Pick up where you left off"></a>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="artwing-d/09_resets.png"><img src="artwing-d/09_resets.png" width="100%" alt="Reset parameters, effect or image"></a>
-    </td>
-  </tr>
-  <tr>
+   <tr>
     <td width="33%" align="center" valign="top">
       <a href="artwing-d/10_themes.png"><img src="artwing-d/10_themes.png" width="100%" alt="Themes"></a>
     </td>
