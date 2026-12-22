@@ -13,26 +13,26 @@ The motivation was equally simple: G'MIC is one of the most powerful and underap
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="demos/01_apply_effect.png"><img src="demos/01_apply_effect.png" width="100%" alt="Apply an effect and tweak it"></a>
+      <a href="artwing-d/01_apply_effect.png"><img src="artwing-d/01_apply_effect.png" width="100%" alt="Apply an effect and tweak it"></a>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="demos/02_open_images.png"><img src="demos/02_open_images.png" width="100%" alt="Open images from anywhere"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="demos/03_effect_tour.png"><img src="demos/03_effect_tour.png" width="100%" alt="Tour the effect categories"></a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="demos/04_realtime.png"><img src="demos/04_realtime.png" width="100%" alt="Realtime FX on every picked image"></a>
+      <a href="artwing-d/02_open_images.png"><img src="artwing-d/02_open_images.png" width="100%" alt="Open images from anywhere"></a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="demos/05_stack.png"><img src="demos/05_stack.png" width="100%" alt="Stack effects with CREATE"></a>
+      <a href="artwing-d/03_effect_tour.png"><img src="artwing-d/03_effect_tour.png" width="100%" alt="Tour the effect categories"></a>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="demos/06_save.png"><img src="demos/06_save.png" width="100%" alt="CREATE and EXPORT"></a>
+      <a href="artwing-d/04_realtime.png"><img src="artwing-d/04_realtime.png" width="100%" alt="Realtime FX on every picked image"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="artwing-d/05_stack.png"><img src="artwing-d/05_stack.png" width="100%" alt="Stack effects with CREATE"></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="artwing-d/06_save.png"><img src="artwing-d/06_save.png" width="100%" alt="CREATE and EXPORT"></a>
     </td>
   </tr>
 </table>
@@ -40,24 +40,24 @@ The motivation was equally simple: G'MIC is one of the most powerful and underap
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
-      <a href="demos/07_load_project.png"><img src="demos/07_load_project.png" width="100%" alt="Load a saved project"></a>
+      <a href="artwing-d/07_load_project.png"><img src="artwing-d/07_load_project.png" width="100%" alt="Load a saved project"></a>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="demos/08_restore.png"><img src="demos/08_restore.png" width="100%" alt="Pick up where you left off"></a>
+      <a href="artwing-d/08_restore.png"><img src="artwing-d/08_restore.png" width="100%" alt="Pick up where you left off"></a>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="demos/09_resets.png"><img src="demos/09_resets.png" width="100%" alt="Reset parameters, effect or image"></a>
+      <a href="artwing-d/09_resets.png"><img src="artwing-d/09_resets.png" width="100%" alt="Reset parameters, effect or image"></a>
     </td>
   </tr>
   <tr>
     <td width="33%" align="center" valign="top">
-      <a href="demos/10_themes.png"><img src="demos/10_themes.png" width="100%" alt="Themes"></a>
+      <a href="artwing-d/10_themes.png"><img src="artwing-d/10_themes.png" width="100%" alt="Themes"></a>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="demos/11_grid.png"><img src="demos/11_grid.png" width="100%" alt="Edit parameters in the grid"></a>
+      <a href="artwing-d/11_grid.png"><img src="artwing-d/11_grid.png" width="100%" alt="Edit parameters in the grid"></a>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="demos/12_files.png"><img src="demos/12_files.png" width="100%" alt="Copy, move and delete files"></a>
+      <a href="artwing-d/12_files.png"><img src="artwing-d/12_files.png" width="100%" alt="Copy, move and delete files"></a>
     </td>
   </tr>
 </table>
